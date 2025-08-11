@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ansh Gupta • Portfolio</title>
+  <meta name="description" content="Portfolio of Ansh Gupta — Frontend Developer & Competitive Programmer">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Ansh Gupta</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="blobs" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero container reveal">
+      <div class="hero-content">
+        <h1>Hi, I’m <span class="highlight">Ansh Gupta</span>.</h1>
+        <p class="lead">Frontend Developer & Competitive Programmer, building fast, accessible, and visually appealing web applications while tackling complex algorithmic problems.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <h2 class="section-title reveal">Selected Projects</h2>
+      <p class="section-sub reveal delay-1">Some of my recent work in frontend development and competitive programming.</p>
+      <div class="projects-grid">
+        <div class="card reveal delay-2">
+          <h3>Buddy AI</h3>
+          <p>Gemini-style AI chatbot UI with modular, responsive design. Reduced load time by 70% via Vite optimizations and lazy loading.</p>
+          <a href="https://buddy-ai-orpin.vercel.app/" target="_blank" class="btn primary">Live Demo</a>
+          <a href="https://github.com/AGtheking326/BuddyAI" target="_blank" class="btn ghost">Code</a>
+        </div>
+        <div class="card reveal delay-3">
+          <h3>Personal Portfolio Website</h3>
+          <p>Responsive portfolio with 100% Lighthouse accessibility score. Designed with HTML, CSS, and JavaScript.</p>
+          <a href="https://personal-portfolio326.netlify.app/" target="_blank" class="btn primary">Live Demo</a>
+          <a href="https://github.com/AGtheking326/personal-portfolio-" target="_blank" class="btn ghost">Code</a>
+        </div>
+        <div class="card reveal delay-4">
+          <h3>Competitive Programming Profiles</h3>
+          <p>Active participant on Codeforces (Pupil), CodeChef (3★), and LeetCode.</p>
+          <a href="https://codeforces.com/profile/anshgutpa326" target="_blank" class="btn primary">Codeforces</a>
+          <a href="https://www.codechef.com/users/ansh3262004" target="_blank" class="btn ghost">CodeChef</a>
+          <a href="https://leetcode.com/u/Ansh_Gupta326/" target="_blank" class="btn ghost">LeetCode</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section alt container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal delay-1">
+          <p>I am a B.Tech student at Ajay Kumar Garg Engineering College, Ghaziabad with a CGPA of 8.628. I specialize in frontend development, competitive programming, and responsive design. I enjoy working with React.js, Vite, and MongoDB, and am experienced with Git-based workflows and deployment on Vercel & Netlify.</p>
+          <ul class="skills">
+            <li>C / C++</li>
+            <li>JavaScript</li>
+            <li>HTML5 / CSS3</li>
+            <li>React.js / Vite</li>
+            <li>MongoDB</li>
+            <li>Data Structures & Algorithms</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2 class="section-title reveal">Contact</h2>
+      <p class="reveal delay-1">Have a project in mind or want to collaborate? Let’s talk.</p>
+      <form id="contactForm" class="contact-form reveal delay-2" onsubmit="return false;">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button class="btn primary" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ansh Gupta • 
+        <a href="https://github.com/AGtheking326" target="_blank">GitHub</a> • 
+        <a href="https://www.linkedin.com/in/ansh-gupta-014a262ab/" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+:root {
+  --bg: #0f1226;
+  --glass: rgba(255, 255, 255, 0.04);
+  --muted: #97a0c7;
+  --accent1: #7b61ff;
+  --accent2: #34d1ff;
+  --white: #fff;
+  --radius: 14px;
+  --container: 1100px;
+  --anim-duration: 800ms;
+  --shadow: 0 6px 20px rgba(5, 10, 30, 0.6);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--white);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: var(--container);
+  margin: auto;
+  padding: 48px 24px;
+}
+
+header {
+  position: relative;
+  padding-top: 20px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+  color: var(--white);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-toggle span {
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+}
+
+.primary-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.primary-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.primary-nav a:hover {
+  color: var(--white);
+}
+
+.blobs {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.blob {
+  position: absolute;
+  filter: blur(50px);
+  opacity: 0.3;
+}
+
+.b1 {
+  width: 300px;
+  height: 300px;
+  background: var(--accent1);
+  top: -80px;
+  left: -80px;
+  animation: float 8s ease-in-out infinite;
+}
+
+.b2 {
+  width: 200px;
+  height: 200px;
+  background: var(--accent2);
+  top: 50px;
+  right: -60px;
+  animation: float 10s ease-in-out infinite;
+}
+
+.b3 {
+  width: 150px;
+  height: 150px;
+  background: pink;
+  bottom: -80px;
+  left: 40%;
+  animation: float 12s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.highlight {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lead {
+  color: var(--muted);
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: var(--white);
+  border: none;
+}
+
+.btn.primary:hover {
+  background: linear-gradient(90deg, var(--accent2), var(--accent1));
+  transform: scale(1.05);
+}
+
+.btn.ghost {
+  border: 1px solid var(--muted);
+  color: var(--white);
+}
+
+.btn.ghost:hover {
+  border-color: var(--accent2);
+  transform: scale(1.05);
+}
+
+.section {
+  padding: 64px 0;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--glass);
+  border-radius: 12px;
+  padding: 16px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+}
+
+.skills li {
+  background: var(--glass);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--glass);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--white);
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  align-self: flex-start;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--glass);
+}
+
+/* Reveal Animation */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.js-enabled .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity var(--anim-duration) ease, transform var(--anim-duration) ease;
+}
+
+.js-enabled .reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 { transition-delay: 0.2s; }
+.delay-2 { transition-delay: 0.4s; }
+.delay-3 { transition-delay: 0.6s; }
+.delay-4 { transition-delay: 0.8s; }
